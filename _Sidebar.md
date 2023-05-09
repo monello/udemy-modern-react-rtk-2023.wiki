@@ -1,9 +1,9 @@
-**Home**
+### Home
 * [Home](https://github.com/monello/udemy-modern-react-rtk-2023/wiki)
 * [Order of Branches](https://github.com/monello/udemy-modern-react-rtk-2023/wiki/Order-of-Branches)
 * [Useful Resources](https://github.com/monello/udemy-modern-react-rtk-2023/wiki/Useful-Resources)
 
-**Section 1**
+**Section 1 - Project**
 
 JSX - Javascript XML
 * [Notes on JSX](https://github.com/monello/udemy-modern-react-rtk-2023/wiki/Notes-about-JSX)
@@ -13,3 +13,4 @@ JSX - Javascript XML
 
 React Components
 * [Component creation steps](https://github.com/monello/udemy-modern-react-rtk-2023/wiki/Basics-on-hos-to-create-a-React-Component)
+

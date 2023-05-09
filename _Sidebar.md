@@ -7,3 +7,4 @@
 * [Notes about JSX](https://github.com/monello/udemy-modern-react-rtk-2023/wiki/Notes-about-JSX)
    * [Variables in JSX](https://github.com/monello/udemy-modern-react-rtk-2023/wiki/Injecting-variables-into-JSX)
    * [Expessions in JSX](https://github.com/monello/udemy-modern-react-rtk-2023/wiki/Expressions-in-JSX)
+   * [Passing values to component props](https://github.com/monello/udemy-modern-react-rtk-2023/wiki/Passing-values-to-component-properties)

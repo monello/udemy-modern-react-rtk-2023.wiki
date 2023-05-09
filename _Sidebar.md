@@ -5,3 +5,4 @@
 
 **Section 1**
 * [Notes about JSX](https://github.com/monello/udemy-modern-react-rtk-2023/wiki/Notes-about-JSX)
+   * [Variables in JSX](https://github.com/monello/udemy-modern-react-rtk-2023/wiki/Injecting-variables-into-JSX)

@@ -14,3 +14,6 @@
 **React Components**
 * [Component creation steps](https://github.com/monello/udemy-modern-react-rtk-2023/wiki/Basics-on-hos-to-create-a-React-Component)
 
+### PDA's Project
+
+**The `index.js` = Entry point file**

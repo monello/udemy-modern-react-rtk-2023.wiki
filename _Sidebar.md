@@ -1,4 +1,10 @@
 **Home**
 * [Home](https://github.com/monello/udemy-modern-react-rtk-2023/wiki)
-* [Order of Branches](https://github.com/monello/udemy-modern-react-rtk-2023/wiki)
+* [Order of Branches](https://github.com/monello/udemy-modern-react-rtk-2023/wiki/Order-of-Branches)
 * [Useful Resources](https://github.com/monello/udemy-modern-react-rtk-2023/wiki/Useful-Resources)
+* [Animals](https://github.com/monello/udemy-modern-react-rtk-2023/tree/animals)
+* [Pics](https://github.com/monello/udemy-modern-react-rtk-2023/tree/pics)
+* [Books](https://github.com/monello/udemy-modern-react-rtk-2023/tree/books)
+* [Components](https://github.com/monello/udemy-modern-react-rtk-2023/tree/components)
+* [Cars](https://github.com/monello/udemy-modern-react-rtk-2023/tree/cars)
+* [Media](https://github.com/monello/udemy-modern-react-rtk-2023/tree/media)

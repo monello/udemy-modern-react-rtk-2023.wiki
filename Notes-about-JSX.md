@@ -1,11 +1,11 @@
 # Notes about JSX
 
 `JSX` is a special syntax that looks very much like `HTML`. It can even understand `HTML` elements too.
-However it is **not** `HTML`, but just special syntactical sugar that makes it easier to code the elements (components) we eventually want to display (render) to the browser.
+However, it is **not** `HTML`, but just special syntactical sugar that makes it easier to code the elements (components) we eventually want to display (render) to the browser.
 
 1. We type `JSX`, because it's nice and clean, therefore easy to read. (looks like `HTML`). That is the only reason we type `JSX`.
 2. A package called `Babel`, will then take all our `JSX` and convert it into `JS` syntax that can run in the browser (`JS` can run in any browser) 
-3. The `JS` `Babel` generates is functions that return React components in the format of an object
+3. The `JS` that `Babel` generates are functions that return React components in the format of an object
 
 ### Transpiling example
 
@@ -42,9 +42,9 @@ The `createElement()` function returns the following object (React component)
 
 ## React.createElement(type, props, ...children)
 `React.createElement()` takes 3 parameters"
-1. type: valid React component type, the example above: `h1`
-2. props: any arguments you want to send to the component. This the above example we didn't send arguments
-3. ...children (optional): any components/content that you want to have displayed between the opening and closing tags of the component
+1. **type**: valid React component type, the example above: `h1`
+2. **props**: any arguments you want to send to the component. In the above example, we didn't send arguments
+3. **...children** (optional): any components/content that you want to have displayed between the opening and closing tags of the component
 
 `createElement()` is a function that returns an object
 

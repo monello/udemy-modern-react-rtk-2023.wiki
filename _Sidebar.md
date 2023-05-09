@@ -4,6 +4,7 @@
 * [Useful Resources](https://github.com/monello/udemy-modern-react-rtk-2023/wiki/Useful-Resources)
 
 **Section 1**
+
 JSX - Javascript XML
 * [Notes on JSX](https://github.com/monello/udemy-modern-react-rtk-2023/wiki/Notes-about-JSX)
 * [Variables in JSX](https://github.com/monello/udemy-modern-react-rtk-2023/wiki/Injecting-variables-into-JSX)

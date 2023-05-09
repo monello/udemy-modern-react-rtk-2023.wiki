@@ -16,4 +16,4 @@
 
 ### PDA's Project
 
-**The `index.js` = Entry point file**
+**The `index.js` - Entry point file**

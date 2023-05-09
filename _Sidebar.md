@@ -3,14 +3,14 @@
 * [Order of Branches](https://github.com/monello/udemy-modern-react-rtk-2023/wiki/Order-of-Branches)
 * [Useful Resources](https://github.com/monello/udemy-modern-react-rtk-2023/wiki/Useful-Resources)
 
-**Section 1 - Project**
+### Section 1 - Project
 
-JSX - Javascript XML
+**JSX - Javascript XML**
 * [Notes on JSX](https://github.com/monello/udemy-modern-react-rtk-2023/wiki/Notes-about-JSX)
 * [Variables in JSX](https://github.com/monello/udemy-modern-react-rtk-2023/wiki/Injecting-variables-into-JSX)
 * [Expessions in JSX](https://github.com/monello/udemy-modern-react-rtk-2023/wiki/Expressions-in-JSX)
 * [Passing values to component props](https://github.com/monello/udemy-modern-react-rtk-2023/wiki/Passing-values-to-component-properties)
 
-React Components
+**React Components**
 * [Component creation steps](https://github.com/monello/udemy-modern-react-rtk-2023/wiki/Basics-on-hos-to-create-a-React-Component)
 

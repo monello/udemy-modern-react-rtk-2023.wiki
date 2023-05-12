@@ -19,7 +19,7 @@ These are discussed in more detail later as their topics become relevant.
 This file is usually located directly in the `src` folder.
 
 ```
-`src/index.js`
+src/index.js
 ```
 
 ## Example

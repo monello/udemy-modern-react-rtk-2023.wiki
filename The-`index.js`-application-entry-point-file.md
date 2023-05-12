@@ -1,3 +1,19 @@
+## Intro
+
+This is the main entry point or startup file that is called when the application is initially loaded.
+
+We normally keep this file quite basic and is generally used to load the `<App />` component.
+
+This file (specifically what we pass here to the `render()` function) is the very top-level of the application.
+
+Anything that ypu want to make available to your entire applicaton can be added to this file.
+ - Site wide Theme
+ - State management provider
+ - Routing Providers
+etc.
+
+These are discussed in more detail later as their topics become relevant.
+
 ## Example
 
 ```javascript

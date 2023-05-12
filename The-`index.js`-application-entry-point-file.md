@@ -6,13 +6,21 @@ We normally keep this file quite basic and is generally used to load the `<App /
 
 This file (specifically what we pass here to the `render()` function) is the very top-level of the application.
 
-Anything that ypu want to make available to your entire applicaton can be added to this file.
- - Site wide Theme
+Anything that you want to make available to your entire application can be added to this file.
+ - Site-wide Theme
  - State management provider
  - Routing Providers
 etc.
 
 These are discussed in more detail later as their topics become relevant.
+
+## Location
+
+This file is usually located directly in the `src` folder.
+
+```
+`src/index.js`
+```
 
 ## Example
 

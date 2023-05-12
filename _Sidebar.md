@@ -18,3 +18,4 @@
 
 **Basic Project Structure**
 * [Application entry point file](https://github.com/monello/udemy-modern-react-rtk-2023/wiki/The-%60index.js%60-application-entry-point-file)
+* [Main App component](https://github.com/monello/udemy-modern-react-rtk-2023/wiki/Top-level-App-component)

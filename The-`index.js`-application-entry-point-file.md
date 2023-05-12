@@ -43,7 +43,7 @@ root.render(
 ## Description
 1. Use plain JavaScript to target the DOM element that we want to inject the React App into.
    
-Here we use `createAlementById('root)` but `querySelector('#root`)` would also work. The point is we want to get a handle on the element in the `public/index.hrml` that has the `id` attribute of `root`
+Here we use `createAlementById('root')` but `querySelector('#root')` would also work. The point is we want to get a handle on the element in the `public/index.hrml` that has the `id` attribute of `root`
 
 ```HTML
 <div id="root"></div>
